@@ -1,20 +1,20 @@
 {
-  "name": "pathy",
-  "package": "pathy",
-  "version": "1.0.0",
-  "title": "مكتبة pathy — مكتبة pathy للغة APL للغة APL",
-  "description": "مكتبة pathy للغة APL. كلمات عربية للغة APL تلف حزمة pathy.",
-  "entry": "pathy_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "pathy"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "pathy"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-pathy"
+ "name": "pathy",
+ "package": "pathy",
+ "version": "1.0.0",
+ "title": "مكتبة pathy للغة APL",
+ "description": "مكتبة pathy للغة APL. كلمات عربية للغة APL تلف حزمة pathy.",
+ "entry": "pathy_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "pathy"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "pathy"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-pathy"
 }
