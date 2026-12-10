@@ -3,7 +3,7 @@
  "package": "pathy",
  "version": "1.0.0",
  "title": "مكتبة pathy للغة APL",
- "description": "مكتبة pathy للغة APL. كلمات عربية للغة APL تلف حزمة pathy.",
+ "description": "مسارات موحّدة للتخزين المحلي والسحابي بأسماء عربية: S3 وAzure وGCS.",
  "entry": "pathy_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
