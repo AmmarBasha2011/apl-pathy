@@ -1,3 +1,5 @@
+Last updated: 2026-12-04
+
 # مكتبة pathy للغة APL
 
 مكتبة pathy للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `pathy`.
